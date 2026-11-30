@@ -64,5 +64,16 @@
     "lien": "https://www.themoviedb.org/movie/30508",
     "definitif": true,
     "choisi_le": "2026-11-30T02:25+01:00"
+  },
+  "2026-S49": {
+    "titre": "Les Seuls Amoureux de la Nuit",
+    "titre_original": "Only Lovers Left Alive",
+    "annee": 2013,
+    "realisateur": "Jim Jarmusch",
+    "pourquoi": "Tu ressentiras la même mélancolie électro‑ambient que dans les morceaux de The Blaze, et les moments plus intenses rappellent l’énergie brute de Kyo.",
+    "affiche": "https://image.tmdb.org/t/p/w342/nStv0fXQmYdEqFQqEYHlVhd4lGj.jpg",
+    "lien": "https://www.themoviedb.org/movie/152603",
+    "definitif": false,
+    "choisi_le": "2026-11-30T12:37+01:00"
   }
 }
