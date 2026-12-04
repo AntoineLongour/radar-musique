@@ -1882,5 +1882,105 @@
   "pochette": "https://i.scdn.co/image/ab67616d00001e025d6121285c42ea4535e59048",
   "lien": "https://open.spotify.com/track/3E7ZwUMJFqpsDOJzEkBrQ7",
   "duree_ms": 230640
+ },
+ {
+  "date": "2026-12-04T16:38:51.290Z",
+  "titre": "Sign of the Times",
+  "id": "5Ohxk2dO5COHF1krpoPigN",
+  "artistes": [
+   "Harry Styles"
+  ],
+  "album": "Harry Styles",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e023f8b8a9c71b2bd2f3019940b",
+  "lien": "https://open.spotify.com/track/5Ohxk2dO5COHF1krpoPigN",
+  "duree_ms": 340706
+ },
+ {
+  "date": "2026-12-04T16:40:22.099Z",
+  "titre": "North Pole",
+  "id": "0m74fvFOwWfr2QoHgZHnni",
+  "artistes": [
+   "Boohavinn"
+  ],
+  "album": "North Pole",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e0204823c7c3af2fb2d69d173c3",
+  "lien": "https://open.spotify.com/track/0m74fvFOwWfr2QoHgZHnni",
+  "duree_ms": 88095
+ },
+ {
+  "date": "2026-12-04T16:44:34.891Z",
+  "titre": "A Horse with No Name",
+  "id": "54eZmuggBFJbV7k248bTTt",
+  "artistes": [
+   "America",
+   "George Martin"
+  ],
+  "album": "America",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02cc2ef2810c85fde8ec60cbc4",
+  "lien": "https://open.spotify.com/track/54eZmuggBFJbV7k248bTTt",
+  "duree_ms": 252239
+ },
+ {
+  "date": "2026-12-04T16:48:47.578Z",
+  "titre": "Un jour, je l'aurai",
+  "id": "0Qx1ecCyHjCwGdKy85DZ8y",
+  "artistes": [
+   "Jul"
+  ],
+  "album": "Un jour, je l'aurai",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02edf3b8872ea84a42248c76b6",
+  "lien": "https://open.spotify.com/track/0Qx1ecCyHjCwGdKy85DZ8y",
+  "duree_ms": 226760
+ },
+ {
+  "date": "2026-12-04T17:02:23.598Z",
+  "titre": "Strange Weather",
+  "id": "2CwHFaG0rLOGpYDm9ShLME",
+  "artistes": [
+   "Anna Calvi",
+   "David Byrne"
+  ],
+  "album": "One Breath (Deluxe Edition)",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e025b79a149e3c4e1b5261d7cad",
+  "lien": "https://open.spotify.com/track/2CwHFaG0rLOGpYDm9ShLME",
+  "duree_ms": 334173
+ },
+ {
+  "date": "2026-12-04T17:07:30.351Z",
+  "titre": "7 Seconds (feat. Neneh Cherry)",
+  "id": "4sv1iemiMkkZVTUbV16C8L",
+  "artistes": [
+   "Youssou N'Dour",
+   "Neneh Cherry"
+  ],
+  "album": "The Guide (Wommat)",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02a2c9d286243eb9609d2fe565",
+  "lien": "https://open.spotify.com/track/4sv1iemiMkkZVTUbV16C8L",
+  "duree_ms": 306226
+ },
+ {
+  "date": "2026-12-04T17:11:36.388Z",
+  "titre": "Chicago",
+  "id": "5BKKy9fIJL5uM9fz1SnqyP",
+  "artistes": [
+   "Michael Jackson"
+  ],
+  "album": "XSCAPE",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e0235f36cb686b0d5a12ab3a9f0",
+  "lien": "https://open.spotify.com/track/5BKKy9fIJL5uM9fz1SnqyP",
+  "duree_ms": 245565
+ },
+ {
+  "date": "2026-12-04T17:50:03.238Z",
+  "titre": "Smash the Machine",
+  "id": "1uGnCLf9VWdSZzqHW5TFGN",
+  "artistes": [
+   "Enko",
+   "Gelbkreuz"
+  ],
+  "album": "Smash the Machine",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02c3a6b977aa732502a84caf38",
+  "lien": "https://open.spotify.com/track/1uGnCLf9VWdSZzqHW5TFGN",
+  "duree_ms": 468292
  }
 ]
