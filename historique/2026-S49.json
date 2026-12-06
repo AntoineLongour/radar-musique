@@ -2268,5 +2268,70 @@
   "pochette": "https://i.scdn.co/image/ab67616d00001e02fb8b2c04222171f2c970d6ac",
   "lien": "https://open.spotify.com/track/7jRiYlv4KQU2vT6lG7I1to",
   "duree_ms": 229426
+ },
+ {
+  "date": "2026-12-06T05:50:34.601Z",
+  "titre": "Let's Play",
+  "id": "5KQ6jVizgxjd2XBn8qKKCh",
+  "artistes": [
+   "Dabeull",
+   "HolyBrune",
+   "Dezzy Hollow"
+  ],
+  "album": "Analog Love",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e029f0d28c5f9be9cf12b9c50c3",
+  "lien": "https://open.spotify.com/track/5KQ6jVizgxjd2XBn8qKKCh",
+  "duree_ms": 244146
+ },
+ {
+  "date": "2026-12-06T05:54:55.144Z",
+  "titre": "A Horse with No Name",
+  "id": "54eZmuggBFJbV7k248bTTt",
+  "artistes": [
+   "America",
+   "George Martin"
+  ],
+  "album": "America",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02cc2ef2810c85fde8ec60cbc4",
+  "lien": "https://open.spotify.com/track/54eZmuggBFJbV7k248bTTt",
+  "duree_ms": 252239
+ },
+ {
+  "date": "2026-12-06T05:58:42.445Z",
+  "titre": "Un jour, je l'aurai",
+  "id": "0Qx1ecCyHjCwGdKy85DZ8y",
+  "artistes": [
+   "Jul"
+  ],
+  "album": "Un jour, je l'aurai",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02edf3b8872ea84a42248c76b6",
+  "lien": "https://open.spotify.com/track/0Qx1ecCyHjCwGdKy85DZ8y",
+  "duree_ms": 226760
+ },
+ {
+  "date": "2026-12-06T06:08:46.858Z",
+  "titre": "Strange Weather",
+  "id": "2CwHFaG0rLOGpYDm9ShLME",
+  "artistes": [
+   "Anna Calvi",
+   "David Byrne"
+  ],
+  "album": "One Breath (Deluxe Edition)",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e025b79a149e3c4e1b5261d7cad",
+  "lien": "https://open.spotify.com/track/2CwHFaG0rLOGpYDm9ShLME",
+  "duree_ms": 334173
+ },
+ {
+  "date": "2026-12-06T06:13:53.625Z",
+  "titre": "7 Seconds (feat. Neneh Cherry)",
+  "id": "4sv1iemiMkkZVTUbV16C8L",
+  "artistes": [
+   "Youssou N'Dour",
+   "Neneh Cherry"
+  ],
+  "album": "The Guide (Wommat)",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02a2c9d286243eb9609d2fe565",
+  "lien": "https://open.spotify.com/track/4sv1iemiMkkZVTUbV16C8L",
+  "duree_ms": 306226
  }
 ]
