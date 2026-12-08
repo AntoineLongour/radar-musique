@@ -75,5 +75,16 @@
     "lien": "https://www.themoviedb.org/movie/194",
     "definitif": true,
     "choisi_le": "2026-12-07T01:14+01:00"
+  },
+  "2026-S50": {
+    "titre": "Lost in Translation",
+    "titre_original": "Lost in Translation",
+    "annee": 2003,
+    "realisateur": "Sofia Coppola",
+    "pourquoi": "Tu retrouveras l’atmosphère mélancolique et rêveuse de Kyo, notamment dans « Dernière danse », qui se mêle à la solitude nocturne de Tokyo. Le film capture aussi la tension et l’élégance sombre d’Anna Calvi, comme dans ses morceaux intenses.",
+    "affiche": "https://image.tmdb.org/t/p/w342/bUDD5bfF5EHzBwPhL9iJeZuHjVE.jpg",
+    "lien": "https://www.themoviedb.org/movie/153",
+    "definitif": false,
+    "choisi_le": "2026-12-08T21:29+01:00"
   }
 }
