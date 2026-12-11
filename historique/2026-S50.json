@@ -539,5 +539,118 @@
   "pochette": "https://i.scdn.co/image/ab67616d00001e0259b8b957f164ce660919f1f4",
   "lien": "https://open.spotify.com/track/5fVZC9GiM4e8vu99W0Xf6J",
   "duree_ms": 262533
+ },
+ {
+  "date": "2026-12-11T00:37:07.249Z",
+  "titre": "BREATH",
+  "id": "7jRiYlv4KQU2vT6lG7I1to",
+  "artistes": [
+   "The Blaze"
+  ],
+  "album": "DANCEHALL",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02fb8b2c04222171f2c970d6ac",
+  "lien": "https://open.spotify.com/track/7jRiYlv4KQU2vT6lG7I1to",
+  "duree_ms": 229426
+ },
+ {
+  "date": "2026-12-11T00:38:49.511Z",
+  "titre": "North Pole",
+  "id": "0m74fvFOwWfr2QoHgZHnni",
+  "artistes": [
+   "Boohavinn"
+  ],
+  "album": "North Pole",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e0204823c7c3af2fb2d69d173c3",
+  "lien": "https://open.spotify.com/track/0m74fvFOwWfr2QoHgZHnni",
+  "duree_ms": 88095
+ },
+ {
+  "date": "2026-12-11T00:43:02.287Z",
+  "titre": "A Horse with No Name",
+  "id": "54eZmuggBFJbV7k248bTTt",
+  "artistes": [
+   "America",
+   "George Martin"
+  ],
+  "album": "America",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02cc2ef2810c85fde8ec60cbc4",
+  "lien": "https://open.spotify.com/track/54eZmuggBFJbV7k248bTTt",
+  "duree_ms": 252239
+ },
+ {
+  "date": "2026-12-11T00:46:49.494Z",
+  "titre": "Un jour, je l'aurai",
+  "id": "0Qx1ecCyHjCwGdKy85DZ8y",
+  "artistes": [
+   "Jul"
+  ],
+  "album": "Un jour, je l'aurai",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02edf3b8872ea84a42248c76b6",
+  "lien": "https://open.spotify.com/track/0Qx1ecCyHjCwGdKy85DZ8y",
+  "duree_ms": 226760
+ },
+ {
+  "date": "2026-12-11T00:52:55.336Z",
+  "titre": "Strange Weather",
+  "id": "2CwHFaG0rLOGpYDm9ShLME",
+  "artistes": [
+   "Anna Calvi",
+   "David Byrne"
+  ],
+  "album": "One Breath (Deluxe Edition)",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e025b79a149e3c4e1b5261d7cad",
+  "lien": "https://open.spotify.com/track/2CwHFaG0rLOGpYDm9ShLME",
+  "duree_ms": 334173
+ },
+ {
+  "date": "2026-12-11T00:58:02.080Z",
+  "titre": "7 Seconds (feat. Neneh Cherry)",
+  "id": "4sv1iemiMkkZVTUbV16C8L",
+  "artistes": [
+   "Youssou N'Dour",
+   "Neneh Cherry"
+  ],
+  "album": "The Guide (Wommat)",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02a2c9d286243eb9609d2fe565",
+  "lien": "https://open.spotify.com/track/4sv1iemiMkkZVTUbV16C8L",
+  "duree_ms": 306226
+ },
+ {
+  "date": "2026-12-11T01:02:08.119Z",
+  "titre": "Chicago",
+  "id": "5BKKy9fIJL5uM9fz1SnqyP",
+  "artistes": [
+   "Michael Jackson"
+  ],
+  "album": "XSCAPE",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e0235f36cb686b0d5a12ab3a9f0",
+  "lien": "https://open.spotify.com/track/5BKKy9fIJL5uM9fz1SnqyP",
+  "duree_ms": 245565
+ },
+ {
+  "date": "2026-12-11T01:06:48.879Z",
+  "titre": "Photomaton",
+  "id": "7FAyIPD8YLpUQc5r0MSv60",
+  "artistes": [
+   "Jabberwocky",
+   "Elodie Wildstars"
+  ],
+  "album": "Pola",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e028bc58fe5577dd45266613b2d",
+  "lien": "https://open.spotify.com/track/7FAyIPD8YLpUQc5r0MSv60",
+  "duree_ms": 280120
+ },
+ {
+  "date": "2026-12-11T01:10:28.976Z",
+  "titre": "Chou wasabi (feat. Micky Green)",
+  "id": "1mZbP5dp7CAU2qZI2I6OiV",
+  "artistes": [
+   "Julien Doré",
+   "Micky Green"
+  ],
+  "album": "LØVE",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e020489bcd70ce98903179df96d",
+  "lien": "https://open.spotify.com/track/1mZbP5dp7CAU2qZI2I6OiV",
+  "duree_ms": 219720
  }
 ]
