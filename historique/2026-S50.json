@@ -1285,5 +1285,43 @@
   "pochette": "https://i.scdn.co/image/ab67616d00001e023f8b8a9c71b2bd2f3019940b",
   "lien": "https://open.spotify.com/track/5Ohxk2dO5COHF1krpoPigN",
   "duree_ms": 340706
+ },
+ {
+  "date": "2026-12-13T04:38:05.395Z",
+  "titre": "A Horse with No Name",
+  "id": "54eZmuggBFJbV7k248bTTt",
+  "artistes": [
+   "America",
+   "George Martin"
+  ],
+  "album": "America",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02cc2ef2810c85fde8ec60cbc4",
+  "lien": "https://open.spotify.com/track/54eZmuggBFJbV7k248bTTt",
+  "duree_ms": 252239
+ },
+ {
+  "date": "2026-12-13T04:58:58.070Z",
+  "titre": "A Horse with No Name",
+  "id": "54eZmuggBFJbV7k248bTTt",
+  "artistes": [
+   "America",
+   "George Martin"
+  ],
+  "album": "America",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02cc2ef2810c85fde8ec60cbc4",
+  "lien": "https://open.spotify.com/track/54eZmuggBFJbV7k248bTTt",
+  "duree_ms": 252239
+ },
+ {
+  "date": "2026-12-13T05:02:45.339Z",
+  "titre": "Un jour, je l'aurai",
+  "id": "0Qx1ecCyHjCwGdKy85DZ8y",
+  "artistes": [
+   "Jul"
+  ],
+  "album": "Un jour, je l'aurai",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02edf3b8872ea84a42248c76b6",
+  "lien": "https://open.spotify.com/track/0Qx1ecCyHjCwGdKy85DZ8y",
+  "duree_ms": 226760
  }
 ]
