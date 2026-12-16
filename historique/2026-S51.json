@@ -172,5 +172,537 @@
   "pochette": "https://i.scdn.co/image/ab67616d00001e02c3a6b977aa732502a84caf38",
   "lien": "https://open.spotify.com/track/1uGnCLf9VWdSZzqHW5TFGN",
   "duree_ms": 468292
+ },
+ {
+  "date": "2026-12-14T08:05:42.684Z",
+  "titre": "Careless Whisper",
+  "id": "5WDLRQ3VCdVrKw0njWe5E5",
+  "artistes": [
+   "George Michael"
+  ],
+  "album": "Ladies & Gentlemen",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02813629baee66b2ec5f90ebee",
+  "lien": "https://open.spotify.com/track/5WDLRQ3VCdVrKw0njWe5E5",
+  "duree_ms": 300106
+ },
+ {
+  "date": "2026-12-15T07:31:58.765Z",
+  "titre": "A Horse with No Name",
+  "id": "54eZmuggBFJbV7k248bTTt",
+  "artistes": [
+   "America",
+   "George Martin"
+  ],
+  "album": "America",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02cc2ef2810c85fde8ec60cbc4",
+  "lien": "https://open.spotify.com/track/54eZmuggBFJbV7k248bTTt",
+  "duree_ms": 252239
+ },
+ {
+  "date": "2026-12-15T07:35:45.991Z",
+  "titre": "Un jour, je l'aurai",
+  "id": "0Qx1ecCyHjCwGdKy85DZ8y",
+  "artistes": [
+   "Jul"
+  ],
+  "album": "Un jour, je l'aurai",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02edf3b8872ea84a42248c76b6",
+  "lien": "https://open.spotify.com/track/0Qx1ecCyHjCwGdKy85DZ8y",
+  "duree_ms": 226760
+ },
+ {
+  "date": "2026-12-15T07:46:36.072Z",
+  "titre": "Strange Weather",
+  "id": "2CwHFaG0rLOGpYDm9ShLME",
+  "artistes": [
+   "Anna Calvi",
+   "David Byrne"
+  ],
+  "album": "One Breath (Deluxe Edition)",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e025b79a149e3c4e1b5261d7cad",
+  "lien": "https://open.spotify.com/track/2CwHFaG0rLOGpYDm9ShLME",
+  "duree_ms": 334173
+ },
+ {
+  "date": "2026-12-15T07:51:43.068Z",
+  "titre": "7 Seconds (feat. Neneh Cherry)",
+  "id": "4sv1iemiMkkZVTUbV16C8L",
+  "artistes": [
+   "Youssou N'Dour",
+   "Neneh Cherry"
+  ],
+  "album": "The Guide (Wommat)",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02a2c9d286243eb9609d2fe565",
+  "lien": "https://open.spotify.com/track/4sv1iemiMkkZVTUbV16C8L",
+  "duree_ms": 306226
+ },
+ {
+  "date": "2026-12-15T07:55:49.168Z",
+  "titre": "Chicago",
+  "id": "5BKKy9fIJL5uM9fz1SnqyP",
+  "artistes": [
+   "Michael Jackson"
+  ],
+  "album": "XSCAPE",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e0235f36cb686b0d5a12ab3a9f0",
+  "lien": "https://open.spotify.com/track/5BKKy9fIJL5uM9fz1SnqyP",
+  "duree_ms": 245565
+ },
+ {
+  "date": "2026-12-15T08:13:14.169Z",
+  "titre": "Chou wasabi (feat. Micky Green)",
+  "id": "1mZbP5dp7CAU2qZI2I6OiV",
+  "artistes": [
+   "Julien Doré",
+   "Micky Green"
+  ],
+  "album": "LØVE",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e020489bcd70ce98903179df96d",
+  "lien": "https://open.spotify.com/track/1mZbP5dp7CAU2qZI2I6OiV",
+  "duree_ms": 219720
+ },
+ {
+  "date": "2026-12-15T08:19:21.378Z",
+  "titre": "I'm Not In Love",
+  "id": "5HQEmiV2lKnSO6qa2fsR7x",
+  "artistes": [
+   "10cc"
+  ],
+  "album": "The Original Soundtrack",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02d3e47e52f8f218c9ba12b8eb",
+  "lien": "https://open.spotify.com/track/5HQEmiV2lKnSO6qa2fsR7x",
+  "duree_ms": 366640
+ },
+ {
+  "date": "2026-12-15T08:27:51.712Z",
+  "titre": "Careless Whisper",
+  "id": "5WDLRQ3VCdVrKw0njWe5E5",
+  "artistes": [
+   "George Michael"
+  ],
+  "album": "Ladies & Gentlemen",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02813629baee66b2ec5f90ebee",
+  "lien": "https://open.spotify.com/track/5WDLRQ3VCdVrKw0njWe5E5",
+  "duree_ms": 300106
+ },
+ {
+  "date": "2026-12-15T08:31:42.878Z",
+  "titre": "Can't Get You out of My Head",
+  "id": "3E7ZwUMJFqpsDOJzEkBrQ7",
+  "artistes": [
+   "Kylie Minogue"
+  ],
+  "album": "Fever",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e025d6121285c42ea4535e59048",
+  "lien": "https://open.spotify.com/track/3E7ZwUMJFqpsDOJzEkBrQ7",
+  "duree_ms": 230640
+ },
+ {
+  "date": "2026-12-15T08:37:24.076Z",
+  "titre": "Sign of the Times",
+  "id": "5Ohxk2dO5COHF1krpoPigN",
+  "artistes": [
+   "Harry Styles"
+  ],
+  "album": "Harry Styles",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e023f8b8a9c71b2bd2f3019940b",
+  "lien": "https://open.spotify.com/track/5Ohxk2dO5COHF1krpoPigN",
+  "duree_ms": 340706
+ },
+ {
+  "date": "2026-12-15T08:40:21.680Z",
+  "titre": "on the precipice of defeat",
+  "id": "32SYEk2ksN8iQtz50AtHYj",
+  "artistes": [
+   "Shiro SAGISU"
+  ],
+  "album": "TV Animation BLEACH Original Soundtrack 1",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02bd3814048a90a816b93a96bf",
+  "lien": "https://open.spotify.com/track/32SYEk2ksN8iQtz50AtHYj",
+  "duree_ms": 177106
+ },
+ {
+  "date": "2026-12-15T08:44:38.576Z",
+  "titre": "We Don't Care",
+  "id": "0weIUfQADIArGGFwYbEJP7",
+  "artistes": [
+   "Akon"
+  ],
+  "album": "Morning Energy Boost",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e028a06b42d327c04afafae40cd",
+  "lien": "https://open.spotify.com/track/0weIUfQADIArGGFwYbEJP7",
+  "duree_ms": 256440
+ },
+ {
+  "date": "2026-12-15T08:48:46.809Z",
+  "titre": "king.",
+  "id": "7BnSItJuZ4tSoM8yt6SL77",
+  "artistes": [
+   "db."
+  ],
+  "album": "king. // 2003.",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02034b5a6c5f17d201e3b8e386",
+  "lien": "https://open.spotify.com/track/7BnSItJuZ4tSoM8yt6SL77",
+  "duree_ms": 213333
+ },
+ {
+  "date": "2026-12-15T17:04:39.260Z",
+  "titre": "A Horse with No Name",
+  "id": "54eZmuggBFJbV7k248bTTt",
+  "artistes": [
+   "America",
+   "George Martin"
+  ],
+  "album": "America",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02cc2ef2810c85fde8ec60cbc4",
+  "lien": "https://open.spotify.com/track/54eZmuggBFJbV7k248bTTt",
+  "duree_ms": 252239
+ },
+ {
+  "date": "2026-12-15T17:08:26.515Z",
+  "titre": "Un jour, je l'aurai",
+  "id": "0Qx1ecCyHjCwGdKy85DZ8y",
+  "artistes": [
+   "Jul"
+  ],
+  "album": "Un jour, je l'aurai",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02edf3b8872ea84a42248c76b6",
+  "lien": "https://open.spotify.com/track/0Qx1ecCyHjCwGdKy85DZ8y",
+  "duree_ms": 226760
+ },
+ {
+  "date": "2026-12-15T17:10:07.562Z",
+  "titre": "TELEGRAM",
+  "id": "2OyOfXtgwmSmESLaUshBDO",
+  "artistes": [
+   "MUDA!"
+  ],
+  "album": "TELEGRAM",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02bbf271ce39e27e6165ec5ad2",
+  "lien": "https://open.spotify.com/track/2OyOfXtgwmSmESLaUshBDO",
+  "duree_ms": 100540
+ },
+ {
+  "date": "2026-12-15T17:15:42.257Z",
+  "titre": "Strange Weather",
+  "id": "2CwHFaG0rLOGpYDm9ShLME",
+  "artistes": [
+   "Anna Calvi",
+   "David Byrne"
+  ],
+  "album": "One Breath (Deluxe Edition)",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e025b79a149e3c4e1b5261d7cad",
+  "lien": "https://open.spotify.com/track/2CwHFaG0rLOGpYDm9ShLME",
+  "duree_ms": 334173
+ },
+ {
+  "date": "2026-12-15T17:24:10.700Z",
+  "titre": "7 Seconds (feat. Neneh Cherry)",
+  "id": "4sv1iemiMkkZVTUbV16C8L",
+  "artistes": [
+   "Youssou N'Dour",
+   "Neneh Cherry"
+  ],
+  "album": "The Guide (Wommat)",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02a2c9d286243eb9609d2fe565",
+  "lien": "https://open.spotify.com/track/4sv1iemiMkkZVTUbV16C8L",
+  "duree_ms": 306226
+ },
+ {
+  "date": "2026-12-15T17:28:16.776Z",
+  "titre": "Chicago",
+  "id": "5BKKy9fIJL5uM9fz1SnqyP",
+  "artistes": [
+   "Michael Jackson"
+  ],
+  "album": "XSCAPE",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e0235f36cb686b0d5a12ab3a9f0",
+  "lien": "https://open.spotify.com/track/5BKKy9fIJL5uM9fz1SnqyP",
+  "duree_ms": 245565
+ },
+ {
+  "date": "2026-12-15T17:52:57.066Z",
+  "titre": "Photomaton",
+  "id": "7FAyIPD8YLpUQc5r0MSv60",
+  "artistes": [
+   "Jabberwocky",
+   "Elodie Wildstars"
+  ],
+  "album": "Pola",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e028bc58fe5577dd45266613b2d",
+  "lien": "https://open.spotify.com/track/7FAyIPD8YLpUQc5r0MSv60",
+  "duree_ms": 280120
+ },
+ {
+  "date": "2026-12-15T18:15:02.996Z",
+  "titre": "Chou wasabi (feat. Micky Green)",
+  "id": "1mZbP5dp7CAU2qZI2I6OiV",
+  "artistes": [
+   "Julien Doré",
+   "Micky Green"
+  ],
+  "album": "LØVE",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e020489bcd70ce98903179df96d",
+  "lien": "https://open.spotify.com/track/1mZbP5dp7CAU2qZI2I6OiV",
+  "duree_ms": 219720
+ },
+ {
+  "date": "2026-12-15T18:25:10.919Z",
+  "titre": "Careless Whisper",
+  "id": "5WDLRQ3VCdVrKw0njWe5E5",
+  "artistes": [
+   "George Michael"
+  ],
+  "album": "Ladies & Gentlemen",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02813629baee66b2ec5f90ebee",
+  "lien": "https://open.spotify.com/track/5WDLRQ3VCdVrKw0njWe5E5",
+  "duree_ms": 300106
+ },
+ {
+  "date": "2026-12-15T18:29:02.219Z",
+  "titre": "Can't Get You out of My Head",
+  "id": "3E7ZwUMJFqpsDOJzEkBrQ7",
+  "artistes": [
+   "Kylie Minogue"
+  ],
+  "album": "Fever",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e025d6121285c42ea4535e59048",
+  "lien": "https://open.spotify.com/track/3E7ZwUMJFqpsDOJzEkBrQ7",
+  "duree_ms": 230640
+ },
+ {
+  "date": "2026-12-15T18:34:43.219Z",
+  "titre": "Sign of the Times",
+  "id": "5Ohxk2dO5COHF1krpoPigN",
+  "artistes": [
+   "Harry Styles"
+  ],
+  "album": "Harry Styles",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e023f8b8a9c71b2bd2f3019940b",
+  "lien": "https://open.spotify.com/track/5Ohxk2dO5COHF1krpoPigN",
+  "duree_ms": 340706
+ },
+ {
+  "date": "2026-12-15T18:37:40.737Z",
+  "titre": "on the precipice of defeat",
+  "id": "32SYEk2ksN8iQtz50AtHYj",
+  "artistes": [
+   "Shiro SAGISU"
+  ],
+  "album": "TV Animation BLEACH Original Soundtrack 1",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02bd3814048a90a816b93a96bf",
+  "lien": "https://open.spotify.com/track/32SYEk2ksN8iQtz50AtHYj",
+  "duree_ms": 177106
+ },
+ {
+  "date": "2026-12-15T18:41:57.693Z",
+  "titre": "We Don't Care",
+  "id": "0weIUfQADIArGGFwYbEJP7",
+  "artistes": [
+   "Akon"
+  ],
+  "album": "Morning Energy Boost",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e028a06b42d327c04afafae40cd",
+  "lien": "https://open.spotify.com/track/0weIUfQADIArGGFwYbEJP7",
+  "duree_ms": 256440
+ },
+ {
+  "date": "2026-12-15T18:45:31.495Z",
+  "titre": "king.",
+  "id": "7BnSItJuZ4tSoM8yt6SL77",
+  "artistes": [
+   "db."
+  ],
+  "album": "king. // 2003.",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02034b5a6c5f17d201e3b8e386",
+  "lien": "https://open.spotify.com/track/7BnSItJuZ4tSoM8yt6SL77",
+  "duree_ms": 213333
+ },
+ {
+  "date": "2026-12-15T18:48:58.410Z",
+  "titre": "Hate It Or Love It",
+  "id": "2wGSgTmgSF3xjRrHkTc25R",
+  "artistes": [
+   "The Game",
+   "50 Cent"
+  ],
+  "album": "The Documentary",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02b1d860ab1ba847e778b2796d",
+  "lien": "https://open.spotify.com/track/2wGSgTmgSF3xjRrHkTc25R",
+  "duree_ms": 206400
+ },
+ {
+  "date": "2026-12-15T18:51:42.070Z",
+  "titre": "La Chèvre",
+  "id": "0PC4NdVKfQoz0yDTJA9v1E",
+  "artistes": [
+   "Kaaris"
+  ],
+  "album": "La Chèvre",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02b82d5eb5b9b38925f24e022b",
+  "lien": "https://open.spotify.com/track/0PC4NdVKfQoz0yDTJA9v1E",
+  "duree_ms": 160000
+ },
+ {
+  "date": "2026-12-15T18:56:52.575Z",
+  "titre": "Money in the Bank",
+  "id": "0pwZWfGI1eZMBTHo1qlVG8",
+  "artistes": [
+   "La Rvfleuze"
+  ],
+  "album": "Money in the Bank",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02f889ed4e6abd5422293bf0d8",
+  "lien": "https://open.spotify.com/track/0pwZWfGI1eZMBTHo1qlVG8",
+  "duree_ms": 141786
+ },
+ {
+  "date": "2026-12-15T19:00:41.126Z",
+  "titre": "Rolling in the Deep",
+  "id": "4OSBTYWVwsQhGLF9NHvIbR",
+  "artistes": [
+   "Adele"
+  ],
+  "album": "21",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02e63ac9f24aab9acc90f81960",
+  "lien": "https://open.spotify.com/track/4OSBTYWVwsQhGLF9NHvIbR",
+  "duree_ms": 228093
+ },
+ {
+  "date": "2026-12-15T19:03:08.088Z",
+  "titre": "Ain't No Mountain High Enough",
+  "id": "7ezD6RSxFjX59xGA9xP3DT",
+  "artistes": [
+   "Marvin Gaye",
+   "Tammi Terrell"
+  ],
+  "album": "Favorites",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e0287da4b3e05cbe3391a4e7572",
+  "lien": "https://open.spotify.com/track/7ezD6RSxFjX59xGA9xP3DT",
+  "duree_ms": 146400
+ },
+ {
+  "date": "2026-12-15T19:06:37.898Z",
+  "titre": "Le temps des fleurs",
+  "id": "53axhBZyJ7sHjp1YOwLjeC",
+  "artistes": [
+   "Dalida"
+  ],
+  "album": "Le temps des fleurs",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e0255661f95b69fc688e957a920",
+  "lien": "https://open.spotify.com/track/53axhBZyJ7sHjp1YOwLjeC",
+  "duree_ms": 240133
+ },
+ {
+  "date": "2026-12-15T23:54:19.909Z",
+  "titre": "A Horse with No Name",
+  "id": "54eZmuggBFJbV7k248bTTt",
+  "artistes": [
+   "America",
+   "George Martin"
+  ],
+  "album": "America",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02cc2ef2810c85fde8ec60cbc4",
+  "lien": "https://open.spotify.com/track/54eZmuggBFJbV7k248bTTt",
+  "duree_ms": 252239
+ },
+ {
+  "date": "2026-12-15T23:58:07.203Z",
+  "titre": "Un jour, je l'aurai",
+  "id": "0Qx1ecCyHjCwGdKy85DZ8y",
+  "artistes": [
+   "Jul"
+  ],
+  "album": "Un jour, je l'aurai",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02edf3b8872ea84a42248c76b6",
+  "lien": "https://open.spotify.com/track/0Qx1ecCyHjCwGdKy85DZ8y",
+  "duree_ms": 226760
+ },
+ {
+  "date": "2026-12-15T23:59:48.007Z",
+  "titre": "TELEGRAM",
+  "id": "2OyOfXtgwmSmESLaUshBDO",
+  "artistes": [
+   "MUDA!"
+  ],
+  "album": "TELEGRAM",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02bbf271ce39e27e6165ec5ad2",
+  "lien": "https://open.spotify.com/track/2OyOfXtgwmSmESLaUshBDO",
+  "duree_ms": 100540
+ },
+ {
+  "date": "2026-12-16T00:05:22.612Z",
+  "titre": "Strange Weather",
+  "id": "2CwHFaG0rLOGpYDm9ShLME",
+  "artistes": [
+   "Anna Calvi",
+   "David Byrne"
+  ],
+  "album": "One Breath (Deluxe Edition)",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e025b79a149e3c4e1b5261d7cad",
+  "lien": "https://open.spotify.com/track/2CwHFaG0rLOGpYDm9ShLME",
+  "duree_ms": 334173
+ },
+ {
+  "date": "2026-12-16T00:11:29.705Z",
+  "titre": "I'm Not In Love",
+  "id": "5HQEmiV2lKnSO6qa2fsR7x",
+  "artistes": [
+   "10cc"
+  ],
+  "album": "The Original Soundtrack",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02d3e47e52f8f218c9ba12b8eb",
+  "lien": "https://open.spotify.com/track/5HQEmiV2lKnSO6qa2fsR7x",
+  "duree_ms": 366640
+ },
+ {
+  "date": "2026-12-16T00:16:36.505Z",
+  "titre": "7 Seconds (feat. Neneh Cherry)",
+  "id": "4sv1iemiMkkZVTUbV16C8L",
+  "artistes": [
+   "Youssou N'Dour",
+   "Neneh Cherry"
+  ],
+  "album": "The Guide (Wommat)",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02a2c9d286243eb9609d2fe565",
+  "lien": "https://open.spotify.com/track/4sv1iemiMkkZVTUbV16C8L",
+  "duree_ms": 306226
+ },
+ {
+  "date": "2026-12-16T00:20:48.520Z",
+  "titre": "Chicago",
+  "id": "5BKKy9fIJL5uM9fz1SnqyP",
+  "artistes": [
+   "Michael Jackson"
+  ],
+  "album": "XSCAPE",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e0235f36cb686b0d5a12ab3a9f0",
+  "lien": "https://open.spotify.com/track/5BKKy9fIJL5uM9fz1SnqyP",
+  "duree_ms": 245565
+ },
+ {
+  "date": "2026-12-16T00:25:29.121Z",
+  "titre": "Photomaton",
+  "id": "7FAyIPD8YLpUQc5r0MSv60",
+  "artistes": [
+   "Jabberwocky",
+   "Elodie Wildstars"
+  ],
+  "album": "Pola",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e028bc58fe5577dd45266613b2d",
+  "lien": "https://open.spotify.com/track/7FAyIPD8YLpUQc5r0MSv60",
+  "duree_ms": 280120
+ },
+ {
+  "date": "2026-12-16T00:29:09.404Z",
+  "titre": "Chou wasabi (feat. Micky Green)",
+  "id": "1mZbP5dp7CAU2qZI2I6OiV",
+  "artistes": [
+   "Julien Doré",
+   "Micky Green"
+  ],
+  "album": "LØVE",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e020489bcd70ce98903179df96d",
+  "lien": "https://open.spotify.com/track/1mZbP5dp7CAU2qZI2I6OiV",
+  "duree_ms": 219720
  }
 ]
