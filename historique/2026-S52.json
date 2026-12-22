@@ -121,5 +121,101 @@
   "pochette": "https://i.scdn.co/image/ab67616d00001e022bb31d71a3d0bce10027ba9f",
   "lien": "https://open.spotify.com/track/1bP8oWk4crQOlwlG5DKeGY",
   "duree_ms": 251946
+ },
+ {
+  "date": "2026-12-22T12:34:58.361Z",
+  "titre": "Wishing on a Star",
+  "id": "0u2CGItUO2jYEiFaXD7n5S",
+  "artistes": [
+   "Rose Royce"
+  ],
+  "album": "In Full Bloom",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02b14506bcfd7402d5ec88ec6c",
+  "lien": "https://open.spotify.com/track/0u2CGItUO2jYEiFaXD7n5S",
+  "duree_ms": 291760
+ },
+ {
+  "date": "2026-12-22T12:41:55.061Z",
+  "titre": "Спокойная ночь - Kuzmin Zakhar Remix",
+  "id": "65fURNsMOGNELKmiCNPB9u",
+  "artistes": [
+   "Viktor Tsoi"
+  ],
+  "album": "Виктор Цой Ремиксы",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02467384ab693db8f0850df365",
+  "lien": "https://open.spotify.com/track/65fURNsMOGNELKmiCNPB9u",
+  "duree_ms": 416172
+ },
+ {
+  "date": "2026-12-22T12:44:23.416Z",
+  "titre": "You'll Be The One",
+  "id": "6F1kzwGyX50vfwLSMzRrRB",
+  "artistes": [
+   "Nathan Smoker"
+  ],
+  "album": "You'll Be The One",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e024bb6fdf6ff912c298fa6d480",
+  "lien": "https://open.spotify.com/track/6F1kzwGyX50vfwLSMzRrRB",
+  "duree_ms": 147857
+ },
+ {
+  "date": "2026-12-22T12:49:50.250Z",
+  "titre": "Dance With Somebody",
+  "id": "2ED72AmV8WNCCSg1ubE25x",
+  "artistes": [
+   "Mando Diao"
+  ],
+  "album": "Give Me Fire",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02b8a6cd0d21961343ec57c748",
+  "lien": "https://open.spotify.com/track/2ED72AmV8WNCCSg1ubE25x",
+  "duree_ms": 317866
+ },
+ {
+  "date": "2026-12-22T12:54:02.205Z",
+  "titre": "Eyes Without the Face",
+  "id": "7CmuXVhbJ8AxC4FieidIqA",
+  "artistes": [
+   "Charles Lake"
+  ],
+  "album": "Somebody's Watching Us",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e0263887da7c1ce9d5d2a93b5db",
+  "lien": "https://open.spotify.com/track/7CmuXVhbJ8AxC4FieidIqA",
+  "duree_ms": 251506
+ },
+ {
+  "date": "2026-12-22T12:58:34.656Z",
+  "titre": "September Rain - 2020 Remaster",
+  "id": "6A9YFkei6zWfPSxWxlBecY",
+  "artistes": [
+   "Makoto Matsushita"
+  ],
+  "album": "COLLECTION",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02d917602d1344242baf29fcdb",
+  "lien": "https://open.spotify.com/track/6A9YFkei6zWfPSxWxlBecY",
+  "duree_ms": 271950
+ },
+ {
+  "date": "2026-12-22T13:27:33.872Z",
+  "titre": "Searching",
+  "id": "0mdwSImpao8m3W4YuuW5fe",
+  "artistes": [
+   "Change feat. Luther Vandross"
+  ],
+  "album": "The Glow of Love / Miracles (Special Expanded Edition)",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e028771ab69778494c5b7cd3c3c",
+  "lien": "https://open.spotify.com/track/0mdwSImpao8m3W4YuuW5fe",
+  "duree_ms": 483093
+ },
+ {
+  "date": "2026-12-22T13:30:27.162Z",
+  "titre": "feel it",
+  "id": "4c03O7JAZHMOzvTskAkkes",
+  "artistes": [
+   "ostaprod"
+  ],
+  "album": "feel it",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02578e67af416eda13ba5d9ce9",
+  "lien": "https://open.spotify.com/track/4c03O7JAZHMOzvTskAkkes",
+  "duree_ms": 172800
  }
 ]
