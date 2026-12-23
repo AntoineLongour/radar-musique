@@ -217,5 +217,55 @@
   "pochette": "https://i.scdn.co/image/ab67616d00001e02578e67af416eda13ba5d9ce9",
   "lien": "https://open.spotify.com/track/4c03O7JAZHMOzvTskAkkes",
   "duree_ms": 172800
+ },
+ {
+  "date": "2026-12-22T13:33:16.564Z",
+  "titre": "Moi... Lolita - Radio Edit",
+  "id": "4obanNFBLiSsfh4WKVfqnW",
+  "artistes": [
+   "Alizée"
+  ],
+  "album": "Moi... Lolita",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02511a28b04a51e14b5b627626",
+  "lien": "https://open.spotify.com/track/4obanNFBLiSsfh4WKVfqnW",
+  "duree_ms": 228013
+ },
+ {
+  "date": "2026-12-23T10:48:34.431Z",
+  "titre": "Low (John \"J-C\" Carr Original DJ Edit)",
+  "id": "7DoSXQ7U9OYSnCtqNyxZxY",
+  "artistes": [
+   "Lenny Kravitz",
+   "John Carr"
+  ],
+  "album": "Low (Deluxe Remixes)",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e022fb931c550de94e448794954",
+  "lien": "https://open.spotify.com/track/7DoSXQ7U9OYSnCtqNyxZxY",
+  "duree_ms": 487172
+ },
+ {
+  "date": "2026-12-23T10:52:55.012Z",
+  "titre": "Feel Good Inc.",
+  "id": "4dNskOg4FyMi1Z6vLm4CaB",
+  "artistes": [
+   "Franklaay",
+   "Melodyz Town"
+  ],
+  "album": "feel good inc. - slowed + reverb",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e0229d659620a331dd29185781e",
+  "lien": "https://open.spotify.com/track/4dNskOg4FyMi1Z6vLm4CaB",
+  "duree_ms": 211416
+ },
+ {
+  "date": "2026-12-23T11:16:11.044Z",
+  "titre": "Nubian Queen",
+  "id": "5MmQ8ofn2wqcXAlsmF9uPG",
+  "artistes": [
+   "Michael Angelo"
+  ],
+  "album": "A Sorcerer's Dream",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02252c29c76c17990c4fedee49",
+  "lien": "https://open.spotify.com/track/5MmQ8ofn2wqcXAlsmF9uPG",
+  "duree_ms": 182956
  }
 ]
