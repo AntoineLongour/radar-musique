@@ -267,5 +267,103 @@
   "pochette": "https://i.scdn.co/image/ab67616d00001e02252c29c76c17990c4fedee49",
   "lien": "https://open.spotify.com/track/5MmQ8ofn2wqcXAlsmF9uPG",
   "duree_ms": 182956
+ },
+ {
+  "date": "2026-12-23T11:17:26.357Z",
+  "titre": "Dancin",
+  "id": "18MQFNyKl3F3waAUBSq3eD",
+  "artistes": [
+   "LondonBoon"
+  ],
+  "album": "Dancin",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02ad651f1b6f38252c44a1eb89",
+  "lien": "https://open.spotify.com/track/18MQFNyKl3F3waAUBSq3eD",
+  "duree_ms": 235636
+ },
+ {
+  "date": "2026-12-24T08:34:58.636Z",
+  "titre": "Dancin",
+  "id": "18MQFNyKl3F3waAUBSq3eD",
+  "artistes": [
+   "LondonBoon"
+  ],
+  "album": "Dancin",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02ad651f1b6f38252c44a1eb89",
+  "lien": "https://open.spotify.com/track/18MQFNyKl3F3waAUBSq3eD",
+  "duree_ms": 235636
+ },
+ {
+  "date": "2026-12-24T08:36:38.651Z",
+  "titre": "Wang$ap Freestyle",
+  "id": "0jJn4vElttZOqOrNNQ4Vbn",
+  "artistes": [
+   "Madook"
+  ],
+  "album": "Enjoy The Moment",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02989a4e888dee683b3189f9c5",
+  "lien": "https://open.spotify.com/track/0jJn4vElttZOqOrNNQ4Vbn",
+  "duree_ms": 99512
+ },
+ {
+  "date": "2026-12-24T08:41:17.845Z",
+  "titre": "Tombé pour elle (feat. Amel Bent)",
+  "id": "5DCxMQMmW3UFZUj1QtUvVc",
+  "artistes": [
+   "La Fouine",
+   "Amel Bent"
+  ],
+  "album": "Aller Retour",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e022f9acd477f2d3fc21bb13a4d",
+  "lien": "https://open.spotify.com/track/5DCxMQMmW3UFZUj1QtUvVc",
+  "duree_ms": 278640
+ },
+ {
+  "date": "2026-12-24T08:44:55.325Z",
+  "titre": "Volare",
+  "id": "3JMFZbR0hM7upOJ3QFHoH7",
+  "artistes": [
+   "Miguel y Oscar"
+  ],
+  "album": "CARÀMBA CHE COMPILATION",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02b4f0a8fe53cff7e5cdf6db1d",
+  "lien": "https://open.spotify.com/track/3JMFZbR0hM7upOJ3QFHoH7",
+  "duree_ms": 217040
+ },
+ {
+  "date": "2026-12-24T08:53:25.264Z",
+  "titre": "Tombé pour elle (feat. Amel Bent)",
+  "id": "5DCxMQMmW3UFZUj1QtUvVc",
+  "artistes": [
+   "La Fouine",
+   "Amel Bent"
+  ],
+  "album": "Aller Retour",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e022f9acd477f2d3fc21bb13a4d",
+  "lien": "https://open.spotify.com/track/5DCxMQMmW3UFZUj1QtUvVc",
+  "duree_ms": 278640
+ },
+ {
+  "date": "2026-12-24T08:57:52.655Z",
+  "titre": "Lie To Me",
+  "id": "2o3eZ4Y0PbtaYgpzIDQWL2",
+  "artistes": [
+   "Chris Isaak"
+  ],
+  "album": "Chris Isaak",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02d2a1a528927f2d50361d07ac",
+  "lien": "https://open.spotify.com/track/2o3eZ4Y0PbtaYgpzIDQWL2",
+  "duree_ms": 253906
+ },
+ {
+  "date": "2026-12-24T09:01:49.656Z",
+  "titre": "Eye in the Sky - Single Edit",
+  "id": "1ARXWpQlm3qIXbEPohdLSe",
+  "artistes": [
+   "The Alan Parsons Project"
+  ],
+  "album": "Eye In The Sky (Sessions)",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02a70cc468ea36be8398c7c1cb",
+  "lien": "https://open.spotify.com/track/1ARXWpQlm3qIXbEPohdLSe",
+  "duree_ms": 236520
  }
 ]
