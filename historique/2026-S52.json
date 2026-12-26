@@ -492,5 +492,107 @@
   "pochette": "https://i.scdn.co/image/ab67616d00001e02bf4733171d920f2a62b24713",
   "lien": "https://open.spotify.com/track/0n4bITAu0Y0nigrz3MFJMb",
   "duree_ms": 263826
+ },
+ {
+  "date": "2026-12-26T11:44:00.409Z",
+  "titre": "Tombé pour elle (feat. Amel Bent)",
+  "id": "5DCxMQMmW3UFZUj1QtUvVc",
+  "artistes": [
+   "La Fouine",
+   "Amel Bent"
+  ],
+  "album": "Aller Retour",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e022f9acd477f2d3fc21bb13a4d",
+  "lien": "https://open.spotify.com/track/5DCxMQMmW3UFZUj1QtUvVc",
+  "duree_ms": 278640
+ },
+ {
+  "date": "2026-12-26T17:39:41.450Z",
+  "titre": "pack up ya bags",
+  "id": "7w5jefRiOIEs0M5udJxyhd",
+  "artistes": [
+   "ktmelodies"
+  ],
+  "album": "pack up ya bags",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e0263f6751df62b41fff36e839e",
+  "lien": "https://open.spotify.com/track/7w5jefRiOIEs0M5udJxyhd",
+  "duree_ms": 132000
+ },
+ {
+  "date": "2026-12-26T17:44:05.762Z",
+  "titre": "Blurred Lines",
+  "id": "0n4bITAu0Y0nigrz3MFJMb",
+  "artistes": [
+   "Robin Thicke",
+   "T.I.",
+   "Pharrell Williams"
+  ],
+  "album": "Blurred Lines (Deluxe)",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02bf4733171d920f2a62b24713",
+  "lien": "https://open.spotify.com/track/0n4bITAu0Y0nigrz3MFJMb",
+  "duree_ms": 263826
+ },
+ {
+  "date": "2026-12-26T17:50:38.590Z",
+  "titre": "Tombé pour elle (feat. Amel Bent)",
+  "id": "5DCxMQMmW3UFZUj1QtUvVc",
+  "artistes": [
+   "La Fouine",
+   "Amel Bent"
+  ],
+  "album": "Aller Retour",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e022f9acd477f2d3fc21bb13a4d",
+  "lien": "https://open.spotify.com/track/5DCxMQMmW3UFZUj1QtUvVc",
+  "duree_ms": 278640
+ },
+ {
+  "date": "2026-12-26T17:56:13.281Z",
+  "titre": "Strange Weather",
+  "id": "2CwHFaG0rLOGpYDm9ShLME",
+  "artistes": [
+   "Anna Calvi",
+   "David Byrne"
+  ],
+  "album": "One Breath (Deluxe Edition)",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e025b79a149e3c4e1b5261d7cad",
+  "lien": "https://open.spotify.com/track/2CwHFaG0rLOGpYDm9ShLME",
+  "duree_ms": 334173
+ },
+ {
+  "date": "2026-12-26T18:00:10.631Z",
+  "titre": "RIVA (Restart the Game) - Radio Edit",
+  "id": "3NUcUhs4hD5nCGsgEjX1bs",
+  "artistes": [
+   "Klingande",
+   "Broken Back"
+  ],
+  "album": "The Album",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e0273c5fc4d116faaa53bae414d",
+  "lien": "https://open.spotify.com/track/3NUcUhs4hD5nCGsgEjX1bs",
+  "duree_ms": 180861
+ },
+ {
+  "date": "2026-12-26T18:06:43.521Z",
+  "titre": "First Day Out",
+  "id": "3muBQDekYAg7jm6hDu6R0Z",
+  "artistes": [
+   "Tee Grizzley"
+  ],
+  "album": "My Moment",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e0224438db1bfee80bd556db8f9",
+  "lien": "https://open.spotify.com/track/3muBQDekYAg7jm6hDu6R0Z",
+  "duree_ms": 254693
+ },
+ {
+  "date": "2026-12-26T18:07:52.346Z",
+  "titre": "Crawling Back To You",
+  "id": "1tDwW1jjes6GKbxWVj5qa3",
+  "artistes": [
+   "DRILLTECHANTS"
+  ],
+  "album": "Crawling Back To You",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02b1c27f0f16b060b296e97ad3",
+  "lien": "https://open.spotify.com/track/1tDwW1jjes6GKbxWVj5qa3",
+  "duree_ms": 68346
  }
 ]
