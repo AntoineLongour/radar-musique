@@ -99,14 +99,14 @@
     "choisi_le": "2026-12-21T03:07+01:00"
   },
   "2026-S52": {
-    "titre": "The Neon Demon",
-    "titre_original": "The Neon Demon",
-    "annee": 2016,
-    "realisateur": "Nicolas Winding Refn",
-    "pourquoi": "L’ambiance ultra‑glamour et froide du film rappelle l’énergie synthétique de Mix Maniacs, tandis que les moments plus mélancoliques évoquent la douceur de « Can't Get You Out of My Head » de Kylie Minogue.",
-    "affiche": "https://image.tmdb.org/t/p/w342/wvF24m4ktOyMZRleuk3kwJhBI0v.jpg",
-    "lien": "https://www.themoviedb.org/movie/301365",
-    "definitif": false,
-    "choisi_le": "2026-12-22T17:48+01:00"
+    "titre": "Dope",
+    "titre_original": "Dope",
+    "annee": 2015,
+    "realisateur": "Rick Famuyiwa",
+    "pourquoi": "Tu sentiras la même énergie urbaine que dans les morceaux de La Fouine et de Robin Thicke, le film mêle rap, R&B et une esthétique néon qui colle à tes écoutes.",
+    "affiche": "https://image.tmdb.org/t/p/w342/9j5yZ3cAZARJ479QerpvrRLolDu.jpg",
+    "lien": "https://www.themoviedb.org/movie/308639",
+    "definitif": true,
+    "choisi_le": "2026-12-28T00:56+01:00"
   }
 }
