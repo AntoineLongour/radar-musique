@@ -594,5 +594,17 @@
   "pochette": "https://i.scdn.co/image/ab67616d00001e02b1c27f0f16b060b296e97ad3",
   "lien": "https://open.spotify.com/track/1tDwW1jjes6GKbxWVj5qa3",
   "duree_ms": 68346
+ },
+ {
+  "date": "2026-12-26T18:08:04.727Z",
+  "titre": "Dernière danse",
+  "id": "7mNErWes3YegbRLgZuILl5",
+  "artistes": [
+   "Kyo"
+  ],
+  "album": "Le chemin",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e0233dc124d9b4bda6dc442a2a8",
+  "lien": "https://open.spotify.com/track/7mNErWes3YegbRLgZuILl5",
+  "duree_ms": 227733
  }
 ]
