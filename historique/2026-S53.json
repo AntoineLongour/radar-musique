@@ -49,5 +49,42 @@
   "pochette": "https://i.scdn.co/image/ab67616d00001e022f9acd477f2d3fc21bb13a4d",
   "lien": "https://open.spotify.com/track/5DCxMQMmW3UFZUj1QtUvVc",
   "duree_ms": 278640
+ },
+ {
+  "date": "2026-12-28T20:58:57.907Z",
+  "titre": "Strange Weather",
+  "id": "2CwHFaG0rLOGpYDm9ShLME",
+  "artistes": [
+   "Anna Calvi",
+   "David Byrne"
+  ],
+  "album": "One Breath (Deluxe Edition)",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e025b79a149e3c4e1b5261d7cad",
+  "lien": "https://open.spotify.com/track/2CwHFaG0rLOGpYDm9ShLME",
+  "duree_ms": 334173
+ },
+ {
+  "date": "2026-12-29T09:36:30.077Z",
+  "titre": "Tempo Smart",
+  "id": "47iVHOC4l0R9B36xZ4B6dT",
+  "artistes": [
+   "Bernardo"
+  ],
+  "album": "Secrets Of Six-Figure Women",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02f0e07fa5f2284619ccbc9ea1",
+  "lien": "https://open.spotify.com/track/47iVHOC4l0R9B36xZ4B6dT",
+  "duree_ms": 254386
+ },
+ {
+  "date": "2026-12-29T09:38:42.601Z",
+  "titre": "pack up ya bags",
+  "id": "7w5jefRiOIEs0M5udJxyhd",
+  "artistes": [
+   "ktmelodies"
+  ],
+  "album": "pack up ya bags",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e0263f6751df62b41fff36e839e",
+  "lien": "https://open.spotify.com/track/7w5jefRiOIEs0M5udJxyhd",
+  "duree_ms": 132000
  }
 ]
