@@ -86,5 +86,19 @@
   "pochette": "https://i.scdn.co/image/ab67616d00001e0263f6751df62b41fff36e839e",
   "lien": "https://open.spotify.com/track/7w5jefRiOIEs0M5udJxyhd",
   "duree_ms": 132000
+ },
+ {
+  "date": "2026-12-29T09:43:06.891Z",
+  "titre": "Blurred Lines",
+  "id": "0n4bITAu0Y0nigrz3MFJMb",
+  "artistes": [
+   "Robin Thicke",
+   "T.I.",
+   "Pharrell Williams"
+  ],
+  "album": "Blurred Lines (Deluxe)",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02bf4733171d920f2a62b24713",
+  "lien": "https://open.spotify.com/track/0n4bITAu0Y0nigrz3MFJMb",
+  "duree_ms": 263826
  }
 ]
