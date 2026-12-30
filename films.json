@@ -108,5 +108,16 @@
     "lien": "https://www.themoviedb.org/movie/308639",
     "definitif": true,
     "choisi_le": "2026-12-28T00:56+01:00"
+  },
+  "2026-S53": {
+    "titre": "Gatsby le Magnifique",
+    "titre_original": "The Great Gatsby",
+    "annee": 2013,
+    "realisateur": "Baz Luhrmann",
+    "pourquoi": "Tu retrouveras l'énergie flamboyante de « Blurred Lines » grâce à la bande‑son qui mêle hip‑hop et pop. L'esthétique chic et contemporaine du film rappelle l'univers éclectique de ktmelodies, entre nostalgie et modernité.",
+    "affiche": "https://image.tmdb.org/t/p/w342/am5tcRDLhuHcFflTXuaPSC46mAd.jpg",
+    "lien": "https://www.themoviedb.org/movie/64682",
+    "definitif": false,
+    "choisi_le": "2026-12-30T07:32+01:00"
   }
 }
