@@ -554,5 +554,537 @@
   "pochette": "https://i.scdn.co/image/ab67616d00001e025b79a149e3c4e1b5261d7cad",
   "lien": "https://open.spotify.com/track/2CwHFaG0rLOGpYDm9ShLME",
   "duree_ms": 334173
+ },
+ {
+  "date": "2026-12-31T10:59:08.802Z",
+  "titre": "Spring Rain",
+  "id": "3hRI5GKMNiAytaNjX9jq4X",
+  "artistes": [
+   "Silvetti"
+  ],
+  "album": "World Without Words",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02ab6ddb66c823ae640b60badc",
+  "lien": "https://open.spotify.com/track/3hRI5GKMNiAytaNjX9jq4X",
+  "duree_ms": 189881
+ },
+ {
+  "date": "2026-12-31T11:02:10.115Z",
+  "titre": "RIVA (Restart the Game) - Radio Edit",
+  "id": "3NUcUhs4hD5nCGsgEjX1bs",
+  "artistes": [
+   "Klingande",
+   "Broken Back"
+  ],
+  "album": "The Album",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e0273c5fc4d116faaa53bae414d",
+  "lien": "https://open.spotify.com/track/3NUcUhs4hD5nCGsgEjX1bs",
+  "duree_ms": 180861
+ },
+ {
+  "date": "2026-12-31T11:06:25.296Z",
+  "titre": "First Day Out",
+  "id": "3muBQDekYAg7jm6hDu6R0Z",
+  "artistes": [
+   "Tee Grizzley"
+  ],
+  "album": "My Moment",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e0224438db1bfee80bd556db8f9",
+  "lien": "https://open.spotify.com/track/3muBQDekYAg7jm6hDu6R0Z",
+  "duree_ms": 254693
+ },
+ {
+  "date": "2026-12-31T11:07:34.142Z",
+  "titre": "Crawling Back To You",
+  "id": "1tDwW1jjes6GKbxWVj5qa3",
+  "artistes": [
+   "DRILLTECHANTS"
+  ],
+  "album": "Crawling Back To You",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02b1c27f0f16b060b296e97ad3",
+  "lien": "https://open.spotify.com/track/1tDwW1jjes6GKbxWVj5qa3",
+  "duree_ms": 68346
+ },
+ {
+  "date": "2026-12-31T11:11:22.392Z",
+  "titre": "Dernière danse",
+  "id": "7mNErWes3YegbRLgZuILl5",
+  "artistes": [
+   "Kyo"
+  ],
+  "album": "Le chemin",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e0233dc124d9b4bda6dc442a2a8",
+  "lien": "https://open.spotify.com/track/7mNErWes3YegbRLgZuILl5",
+  "duree_ms": 227733
+ },
+ {
+  "date": "2026-12-31T11:14:34.202Z",
+  "titre": "Le Graal",
+  "id": "4hMsrR2JpxCeybyWN786qk",
+  "artistes": [
+   "Kyo"
+  ],
+  "album": "L'équilibre",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02ccdb4b564cad90cecfd8e73b",
+  "lien": "https://open.spotify.com/track/4hMsrR2JpxCeybyWN786qk",
+  "duree_ms": 191306
+ },
+ {
+  "date": "2026-12-31T11:18:57.202Z",
+  "titre": "How to Save a Life",
+  "id": "5fVZC9GiM4e8vu99W0Xf6J",
+  "artistes": [
+   "The Fray"
+  ],
+  "album": "How To Save A Life",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e0259b8b957f164ce660919f1f4",
+  "lien": "https://open.spotify.com/track/5fVZC9GiM4e8vu99W0Xf6J",
+  "duree_ms": 262533
+ },
+ {
+  "date": "2026-12-31T11:22:47.146Z",
+  "titre": "BREATH",
+  "id": "7jRiYlv4KQU2vT6lG7I1to",
+  "artistes": [
+   "The Blaze"
+  ],
+  "album": "DANCEHALL",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02fb8b2c04222171f2c970d6ac",
+  "lien": "https://open.spotify.com/track/7jRiYlv4KQU2vT6lG7I1to",
+  "duree_ms": 229426
+ },
+ {
+  "date": "2026-12-31T11:26:51.785Z",
+  "titre": "Let's Play",
+  "id": "5KQ6jVizgxjd2XBn8qKKCh",
+  "artistes": [
+   "Dabeull",
+   "HolyBrune",
+   "Dezzy Hollow"
+  ],
+  "album": "Analog Love",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e029f0d28c5f9be9cf12b9c50c3",
+  "lien": "https://open.spotify.com/track/5KQ6jVizgxjd2XBn8qKKCh",
+  "duree_ms": 244146
+ },
+ {
+  "date": "2026-12-31T12:24:21.350Z",
+  "titre": "Everybody Here Wants You",
+  "id": "0fUXe3vTXSXBZeLWQFinEF",
+  "artistes": [
+   "Jeff Buckley"
+  ],
+  "album": "Pure... Chillout",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02af7661fa42b9426dddb7f82b",
+  "lien": "https://open.spotify.com/track/0fUXe3vTXSXBZeLWQFinEF",
+  "duree_ms": 284253
+ },
+ {
+  "date": "2026-12-31T12:26:06.834Z",
+  "titre": "Tempo Smart",
+  "id": "47iVHOC4l0R9B36xZ4B6dT",
+  "artistes": [
+   "Bernardo"
+  ],
+  "album": "Secrets Of Six-Figure Women",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02f0e07fa5f2284619ccbc9ea1",
+  "lien": "https://open.spotify.com/track/47iVHOC4l0R9B36xZ4B6dT",
+  "duree_ms": 254386
+ },
+ {
+  "date": "2026-12-31T16:00:17.841Z",
+  "titre": "Everybody Here Wants You",
+  "id": "0fUXe3vTXSXBZeLWQFinEF",
+  "artistes": [
+   "Jeff Buckley"
+  ],
+  "album": "Pure... Chillout",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02af7661fa42b9426dddb7f82b",
+  "lien": "https://open.spotify.com/track/0fUXe3vTXSXBZeLWQFinEF",
+  "duree_ms": 284253
+ },
+ {
+  "date": "2026-12-31T16:04:32.740Z",
+  "titre": "Tempo Smart",
+  "id": "47iVHOC4l0R9B36xZ4B6dT",
+  "artistes": [
+   "Bernardo"
+  ],
+  "album": "Secrets Of Six-Figure Women",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02f0e07fa5f2284619ccbc9ea1",
+  "lien": "https://open.spotify.com/track/47iVHOC4l0R9B36xZ4B6dT",
+  "duree_ms": 254386
+ },
+ {
+  "date": "2026-12-31T16:06:45.239Z",
+  "titre": "pack up ya bags",
+  "id": "7w5jefRiOIEs0M5udJxyhd",
+  "artistes": [
+   "ktmelodies"
+  ],
+  "album": "pack up ya bags",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e0263f6751df62b41fff36e839e",
+  "lien": "https://open.spotify.com/track/7w5jefRiOIEs0M5udJxyhd",
+  "duree_ms": 132000
+ },
+ {
+  "date": "2026-12-31T16:22:09.687Z",
+  "titre": "Blurred Lines",
+  "id": "0n4bITAu0Y0nigrz3MFJMb",
+  "artistes": [
+   "Robin Thicke",
+   "T.I.",
+   "Pharrell Williams"
+  ],
+  "album": "Blurred Lines (Deluxe)",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02bf4733171d920f2a62b24713",
+  "lien": "https://open.spotify.com/track/0n4bITAu0Y0nigrz3MFJMb",
+  "duree_ms": 263826
+ },
+ {
+  "date": "2026-12-31T16:27:05.581Z",
+  "titre": "Tombé pour elle (feat. Amel Bent)",
+  "id": "5DCxMQMmW3UFZUj1QtUvVc",
+  "artistes": [
+   "La Fouine",
+   "Amel Bent"
+  ],
+  "album": "Aller Retour",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e022f9acd477f2d3fc21bb13a4d",
+  "lien": "https://open.spotify.com/track/5DCxMQMmW3UFZUj1QtUvVc",
+  "duree_ms": 278640
+ },
+ {
+  "date": "2026-12-31T16:32:40.235Z",
+  "titre": "Strange Weather",
+  "id": "2CwHFaG0rLOGpYDm9ShLME",
+  "artistes": [
+   "Anna Calvi",
+   "David Byrne"
+  ],
+  "album": "One Breath (Deluxe Edition)",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e025b79a149e3c4e1b5261d7cad",
+  "lien": "https://open.spotify.com/track/2CwHFaG0rLOGpYDm9ShLME",
+  "duree_ms": 334173
+ },
+ {
+  "date": "2026-12-31T16:35:50.644Z",
+  "titre": "Spring Rain",
+  "id": "3hRI5GKMNiAytaNjX9jq4X",
+  "artistes": [
+   "Silvetti"
+  ],
+  "album": "World Without Words",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02ab6ddb66c823ae640b60badc",
+  "lien": "https://open.spotify.com/track/3hRI5GKMNiAytaNjX9jq4X",
+  "duree_ms": 189881
+ },
+ {
+  "date": "2026-12-31T16:39:16.032Z",
+  "titre": "RIVA (Restart the Game) - Radio Edit",
+  "id": "3NUcUhs4hD5nCGsgEjX1bs",
+  "artistes": [
+   "Klingande",
+   "Broken Back"
+  ],
+  "album": "The Album",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e0273c5fc4d116faaa53bae414d",
+  "lien": "https://open.spotify.com/track/3NUcUhs4hD5nCGsgEjX1bs",
+  "duree_ms": 180861
+ },
+ {
+  "date": "2026-12-31T16:43:31.149Z",
+  "titre": "First Day Out",
+  "id": "3muBQDekYAg7jm6hDu6R0Z",
+  "artistes": [
+   "Tee Grizzley"
+  ],
+  "album": "My Moment",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e0224438db1bfee80bd556db8f9",
+  "lien": "https://open.spotify.com/track/3muBQDekYAg7jm6hDu6R0Z",
+  "duree_ms": 254693
+ },
+ {
+  "date": "2026-12-31T16:44:40.031Z",
+  "titre": "Crawling Back To You",
+  "id": "1tDwW1jjes6GKbxWVj5qa3",
+  "artistes": [
+   "DRILLTECHANTS"
+  ],
+  "album": "Crawling Back To You",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02b1c27f0f16b060b296e97ad3",
+  "lien": "https://open.spotify.com/track/1tDwW1jjes6GKbxWVj5qa3",
+  "duree_ms": 68346
+ },
+ {
+  "date": "2026-12-31T16:48:28.230Z",
+  "titre": "Dernière danse",
+  "id": "7mNErWes3YegbRLgZuILl5",
+  "artistes": [
+   "Kyo"
+  ],
+  "album": "Le chemin",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e0233dc124d9b4bda6dc442a2a8",
+  "lien": "https://open.spotify.com/track/7mNErWes3YegbRLgZuILl5",
+  "duree_ms": 227733
+ },
+ {
+  "date": "2026-12-31T16:51:40.035Z",
+  "titre": "Le Graal",
+  "id": "4hMsrR2JpxCeybyWN786qk",
+  "artistes": [
+   "Kyo"
+  ],
+  "album": "L'équilibre",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02ccdb4b564cad90cecfd8e73b",
+  "lien": "https://open.spotify.com/track/4hMsrR2JpxCeybyWN786qk",
+  "duree_ms": 191306
+ },
+ {
+  "date": "2026-12-31T17:10:55.953Z",
+  "titre": "How to Save a Life",
+  "id": "5fVZC9GiM4e8vu99W0Xf6J",
+  "artistes": [
+   "The Fray"
+  ],
+  "album": "How To Save A Life",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e0259b8b957f164ce660919f1f4",
+  "lien": "https://open.spotify.com/track/5fVZC9GiM4e8vu99W0Xf6J",
+  "duree_ms": 262533
+ },
+ {
+  "date": "2026-12-31T17:13:35.263Z",
+  "titre": "Futile Devices (Doveman Remix)",
+  "id": "5vTSnZTmS1gMiWuA9kDE19",
+  "artistes": [
+   "Sufjan Stevens"
+  ],
+  "album": "Call Me By Your Name (Original Motion Picture Soundtrack)",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e020db3901606954f424070ff01",
+  "lien": "https://open.spotify.com/track/5vTSnZTmS1gMiWuA9kDE19",
+  "duree_ms": 135443
+ },
+ {
+  "date": "2026-12-31T17:17:25.201Z",
+  "titre": "BREATH",
+  "id": "7jRiYlv4KQU2vT6lG7I1to",
+  "artistes": [
+   "The Blaze"
+  ],
+  "album": "DANCEHALL",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02fb8b2c04222171f2c970d6ac",
+  "lien": "https://open.spotify.com/track/7jRiYlv4KQU2vT6lG7I1to",
+  "duree_ms": 229426
+ },
+ {
+  "date": "2026-12-31T17:21:15.106Z",
+  "titre": "BREATH",
+  "id": "7jRiYlv4KQU2vT6lG7I1to",
+  "artistes": [
+   "The Blaze"
+  ],
+  "album": "DANCEHALL",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02fb8b2c04222171f2c970d6ac",
+  "lien": "https://open.spotify.com/track/7jRiYlv4KQU2vT6lG7I1to",
+  "duree_ms": 229426
+ },
+ {
+  "date": "2026-12-31T17:25:19.756Z",
+  "titre": "Let's Play",
+  "id": "5KQ6jVizgxjd2XBn8qKKCh",
+  "artistes": [
+   "Dabeull",
+   "HolyBrune",
+   "Dezzy Hollow"
+  ],
+  "album": "Analog Love",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e029f0d28c5f9be9cf12b9c50c3",
+  "lien": "https://open.spotify.com/track/5KQ6jVizgxjd2XBn8qKKCh",
+  "duree_ms": 244146
+ },
+ {
+  "date": "2026-12-31T17:30:26.091Z",
+  "titre": "I Love You",
+  "id": "5XhMgAWzou6EjDmQtoyoZE",
+  "artistes": [
+   "Fontaines D.C."
+  ],
+  "album": "Skinty Fia",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02b23737878e75582c2e255029",
+  "lien": "https://open.spotify.com/track/5XhMgAWzou6EjDmQtoyoZE",
+  "duree_ms": 305800
+ },
+ {
+  "date": "2026-12-31T17:34:54.979Z",
+  "titre": "Murder on My Mind",
+  "id": "7eBqSVxrzQZtK2mmgRG6lC",
+  "artistes": [
+   "YNW Melly"
+  ],
+  "album": "I AM YOU",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e020f5397dc6aa91374897182e0",
+  "lien": "https://open.spotify.com/track/7eBqSVxrzQZtK2mmgRG6lC",
+  "duree_ms": 268434
+ },
+ {
+  "date": "2026-12-31T17:38:55.140Z",
+  "titre": "Pumped Up Kicks",
+  "id": "7w87IxuO7BDcJ3YUqCyMTT",
+  "artistes": [
+   "Foster The People"
+  ],
+  "album": "Torches",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02121d5f92cf90576907dfb1e5",
+  "lien": "https://open.spotify.com/track/7w87IxuO7BDcJ3YUqCyMTT",
+  "duree_ms": 239600
+ },
+ {
+  "date": "2026-12-31T17:41:11.739Z",
+  "titre": "TOUT À ZÉRO",
+  "id": "2UNwr8toDEw4UU5DSQmx84",
+  "artistes": [
+   "ZERO TP 550"
+  ],
+  "album": "TOUT À ZÉRO",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e022f01e9369063d786bda97776",
+  "lien": "https://open.spotify.com/track/2UNwr8toDEw4UU5DSQmx84",
+  "duree_ms": 136138
+ },
+ {
+  "date": "2026-12-31T17:43:15.244Z",
+  "titre": "Mexico en Janvier - Lushe Remix",
+  "id": "6IrgCQLtHiFVJwj08FL4uI",
+  "artistes": [
+   "Lushe",
+   "Bigflo & Oli"
+  ],
+  "album": "Mexico en Janvier (Lushe Remix)",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e0222fd48f249f900f7a5400524",
+  "lien": "https://open.spotify.com/track/6IrgCQLtHiFVJwj08FL4uI",
+  "duree_ms": 123000
+ },
+ {
+  "date": "2026-12-31T17:45:20.738Z",
+  "titre": "Afro Trap Pt. 2 (Kakala Bomaye)",
+  "id": "0woiUWlJdYOfGc4LHvJ71n",
+  "artistes": [
+   "MHD"
+  ],
+  "album": "MHD",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02c3490d16a931cb5f265715bf",
+  "lien": "https://open.spotify.com/track/0woiUWlJdYOfGc4LHvJ71n",
+  "duree_ms": 125013
+ },
+ {
+  "date": "2026-12-31T17:47:58.642Z",
+  "titre": "Levels",
+  "id": "6vOeokRJNZjouabFGDLH1C",
+  "artistes": [
+   "BigXthaPlug"
+  ],
+  "album": "AMAR",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02ae3073d954bc1e018ae87a71",
+  "lien": "https://open.spotify.com/track/6vOeokRJNZjouabFGDLH1C",
+  "duree_ms": 157377
+ },
+ {
+  "date": "2026-12-31T17:55:14.058Z",
+  "titre": "Cowboys and Angels - 2010 Remastered Version",
+  "id": "4WCDSDVpgcxtjT9iT8TMGt",
+  "artistes": [
+   "George Michael"
+  ],
+  "album": "Ladies & Gentlemen",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02813629baee66b2ec5f90ebee",
+  "lien": "https://open.spotify.com/track/4WCDSDVpgcxtjT9iT8TMGt",
+  "duree_ms": 434866
+ },
+ {
+  "date": "2026-12-31T17:59:11.373Z",
+  "titre": "No One Noticed",
+  "id": "3siwsiaEoU4Kuuc9WKMUy5",
+  "artistes": [
+   "The Marías"
+  ],
+  "album": "Submarine",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e028aa339341a0b0c813909c831",
+  "lien": "https://open.spotify.com/track/3siwsiaEoU4Kuuc9WKMUy5",
+  "duree_ms": 236906
+ },
+ {
+  "date": "2026-12-31T18:05:53.937Z",
+  "titre": "Lover, You Should've Come Over",
+  "id": "66bRNmcZWbUsCZLbjExJgb",
+  "artistes": [
+   "Jeff Buckley"
+  ],
+  "album": "So Real: Songs from Jeff Buckley (Expanded Edition)",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02ca5921df99cfc07d51ff4739",
+  "lien": "https://open.spotify.com/track/66bRNmcZWbUsCZLbjExJgb",
+  "duree_ms": 402013
+ },
+ {
+  "date": "2026-12-31T18:13:34.754Z",
+  "titre": "La ritournelle",
+  "id": "0vytXvzWGGlIIJwvMPDm2Q",
+  "artistes": [
+   "Sébastien Tellier"
+  ],
+  "album": "Late Night Tales: The Cinematic Orchestra",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e0227eb130d54694a7d31a1a2e0",
+  "lien": "https://open.spotify.com/track/0vytXvzWGGlIIJwvMPDm2Q",
+  "duree_ms": 460382
+ },
+ {
+  "date": "2026-12-31T18:15:45.745Z",
+  "titre": "M.E.",
+  "id": "0YBA7eO8kqEzUoC6zAEutF",
+  "artistes": [
+   "Gary Numan"
+  ],
+  "album": "The Pleasure Principle",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e020b3bc5a3aa41c71b256e0e22",
+  "lien": "https://open.spotify.com/track/0YBA7eO8kqEzUoC6zAEutF",
+  "duree_ms": 337240
+ },
+ {
+  "date": "2026-12-31T18:16:57.546Z",
+  "titre": "i was never gonna be the one for you (snippet)",
+  "id": "2fB3Gu8lFj8tofGchBahR7",
+  "artistes": [
+   "andre is gone",
+   "tRAUMA",
+   "sad cats"
+  ],
+  "album": "corecore memories (snippet)",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02d613feeb6701761f743f0257",
+  "lien": "https://open.spotify.com/track/2fB3Gu8lFj8tofGchBahR7",
+  "duree_ms": 63728
+ },
+ {
+  "date": "2026-12-31T18:36:23.679Z",
+  "titre": "On My Line",
+  "id": "2o7uIR1RTaMWOANolL3cJn",
+  "artistes": [
+   "Lucane",
+   "Bee New",
+   "Yesterday",
+   "Mike Sherm"
+  ],
+  "album": "On My Line",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02ca6463c3a99e780dfb6bca08",
+  "lien": "https://open.spotify.com/track/2o7uIR1RTaMWOANolL3cJn",
+  "duree_ms": 267024
+ },
+ {
+  "date": "2026-12-31T18:39:39.387Z",
+  "titre": "That's All - 2007 Remaster",
+  "id": "2zFdsAIk9r2Mi7Lmm1w3sM",
+  "artistes": [
+   "Genesis"
+  ],
+  "album": "Genesis (2007 Remaster)",
+  "pochette": "https://i.scdn.co/image/ab67616d00001e02945c366eda66495226e4a46d",
+  "lien": "https://open.spotify.com/track/2zFdsAIk9r2Mi7Lmm1w3sM",
+  "duree_ms": 264573
  }
 ]
